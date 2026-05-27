@@ -1,0 +1,80 @@
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 500px; /* Bạn có thể tăng giảm tùy ý */
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #f5f5f5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* Tỉ lệ khung ảnh cố định (Ví dụ vuông hoặc chữ nhật đứng) */
+  .imageContainer {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Chiều cao cố định cho slider */
+  }
+  
+  .image {
+    object-fit: contain; /* Giữ nguyên tỉ lệ ảnh gốc, không bị bóp méo */
+    padding: 10px;
+  }
+  
+  /* Style chung cho 2 nút Next/Prev */
+  .btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, scale 0.1s;
+    z-index: 10;
+  }
+  
+  .btn:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    scale: 1.05;
+  }
+  
+  .btn:active {
+    scale: 0.95;
+  }
+  
+  .prev { left: 15px; }
+  .next { right: 15px; }
+  
+  /* Hệ thống chấm tròn báo hiệu ở đáy slider */
+  .dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .activeDot {
+    background-color: #ffffff;
+    width: 20px; /* Tạo hiệu ứng kén dài cho chấm đang active */
+    border-radius: 4px;
+  }
